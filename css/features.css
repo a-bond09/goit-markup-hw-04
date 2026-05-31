@@ -7,6 +7,18 @@
   width: 264px;
 }
 
+.features-list-icon {
+  fill: #2e2f42;
+  background-color: #f4f4fd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #8e8f99;
+  border-radius: 4px;
+  padding: 24px 100px;
+  margin-bottom: 8px;
+}
+
 .section-features-subtitle {
   font-weight: 500;
   font-size: 20px;
