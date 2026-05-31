@@ -43,7 +43,8 @@
   margin-left: auto;
   margin-right: auto;
   display: block;
-  transition-property: background-color, box-shadow;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+  transition-property: background-color;
   transition-duration: 250ms;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -51,5 +52,4 @@
 .hero-button:hover,
 .hero-button:focus {
   background-color: #404bbf;
-  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
 }
