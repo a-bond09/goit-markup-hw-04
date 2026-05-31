@@ -16,6 +16,45 @@
 
 .section-portfolio-item {
   width: 360px;
+  transition-property: box-shadow;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.wrapper-overlay {
+  position: relative;
+  overflow: hidden;
+}
+
+.overlay-portfolio {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 32px 164px 32px;
+  background-color: #4d5ae5;
+  color: #f4f4fd;
+  transform: translatey(101%);
+  transition-property: transform;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.section-portfolio-item:hover .overlay-portfolio,
+.section-portfolio-item:focus .overlay-portfolio {
+  transform: translatey(0);
+}
+
+.section-portfolio-item:hover,
+.section-portfolio-item:focus {
+  box-shadow:
+    0 2px 1px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16),
+    0 1px 6px 0 rgba(46, 47, 66, 0.08);
 }
 
 .container-portfolio-text {
